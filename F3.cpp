@@ -22,7 +22,7 @@ int main()
     }
     else
     {
-        
+         
     
 	    while (!st.eof())				//read the contents of a file until eof (end of file reached)
         { 
