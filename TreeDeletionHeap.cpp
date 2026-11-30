@@ -6,7 +6,7 @@ class node
 private:
     int data;
     int height;
-    node* right;         
+    node* right;          
     node* left; 
 
 public:
