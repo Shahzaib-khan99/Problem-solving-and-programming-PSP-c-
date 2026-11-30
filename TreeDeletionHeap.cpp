@@ -7,7 +7,7 @@ private:
     int data;
     int height;
     node* right;         
-    node* left;
+    node* left; 
 
 public:
 
