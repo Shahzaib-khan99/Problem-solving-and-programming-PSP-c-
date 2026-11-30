@@ -2,7 +2,7 @@
 using namespace std;
 
 class node
-{ 
+{  
 private:
     int data;
     int height;
