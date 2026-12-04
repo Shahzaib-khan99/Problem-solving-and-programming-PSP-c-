@@ -23,7 +23,7 @@ int main()
     if(!st) 								// Step 3: Checking whether file exist
     {
         cout<<"File creation failed";
-    }
+    } 
     else
     {
         cout<<"New file created\n";
