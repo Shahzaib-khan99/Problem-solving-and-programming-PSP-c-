@@ -10,12 +10,12 @@ Dynamic Matrix Calculator (2D Dynamic Arrays)
  2. Dynamically allocate memory for both matrices.
  3. Populate the matrices with user-provided values.
  4. Implement the following operations:
-	 • Matrix addition.
-	 • Matrix multiplication.
-	 • Transpose of a matrix.
+	 â€¢ Matrix addition.
+	 â€¢ Matrix multiplication.
+	 â€¢ Transpose of a matrix.
  5. Display the results of each operation.
  6. Deallocate the memory after use.
- 
+  
  
  Real-world connection: This scenario simulates real-world matrix calculations used in engineering,
  physics, and computer graphics applications
