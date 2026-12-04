@@ -39,7 +39,7 @@ int main()
    }
    Student rstu[3];
    for(int i = 0; i < 3; i++)
-      rf.read((char *) &rstu[i], sizeof(Student));
+      rf.read((char *) &rstu[i], sizeof(Student)); 
    rf.close();
    if(!rf.good()) {
   cout << "Error occurred at reading time!" << endl;
