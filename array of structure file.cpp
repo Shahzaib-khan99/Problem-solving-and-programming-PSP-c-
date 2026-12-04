@@ -9,7 +9,7 @@ int main()
 {
    ofstream wf("d:\\stu.dat", ios::out | ios::binary);
    if(!wf) 
-   {
+   { 
       cout << "Cannot open file!" << endl;
       return 1;
    }
