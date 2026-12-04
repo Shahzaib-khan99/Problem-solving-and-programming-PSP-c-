@@ -4,7 +4,7 @@ Syntax for file creation: FilePointer.open("Path",ios::mode);
 
 Example of file opened for writing: st.open("E:\studytonight.txt",ios::out);
 Example of file opened for reading: st.open("E:\studytonight.txt",ios::in);
-Example of file opened for appending: st.open("E:\studytonight.txt",ios::app);
+Example of file opened for appending: st.open("E:\studytonight.txt",ios::app); 
 Example of file opened for truncating: st.open("E:\studytonight.txt",ios::trunc);
 */ 
 
