@@ -12,7 +12,7 @@ int main()
    { 
       cout << "Cannot open file!" << endl;
       return 1;
-   }
+   } 
    Student wstu[3];
    
    wstu[0].roll_no = 1;
