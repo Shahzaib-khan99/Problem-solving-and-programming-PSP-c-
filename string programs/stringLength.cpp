@@ -6,7 +6,7 @@ using namespace std;
 
 
 int main()
-{
+{ 
 char name[ ]= "Hello";
   	int len1, len2;
   	len1 = strlen(name);
